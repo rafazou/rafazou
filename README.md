@@ -1,16 +1,37 @@
-### Hi there 👋
+# Rafael Reis Martins
 
-<!--
-**rafazou/rafazou** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Analista de Qualidade (QA) e desenvolvedor. Estou no último ano de Engenharia de Software na UNIVAG.
 
-Here are some ideas to get you started:
+*QA analyst and developer from Brazil, in the final year of a Software Engineering degree. Open to remote work.*
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## O que faço
+
+Trabalho como Analista de Qualidade: testo sistemas antes de chegarem ao usuário e registro cada defeito de forma que o time consiga reproduzir e corrigir.
+
+Também atuo como QA e desenvolvedor num SaaS de gestão de frota para locadoras de veículos. Cuido de levantamento de requisitos, testes, análise de dados e desenvolvimento de funcionalidades. O projeto é privado e protegido por contrato, por isso o código dele não está aqui.
+
+Fora disso, estudo análise de dados com Python e pandas e faço projetos pequenos para testar ideias.
+
+## Onde quero crescer
+
+- Qualidade de software: testes funcionais, regressão e automação
+- Segurança de aplicações web
+- Dados com Python, pandas e Jupyter
+- Produto: transformar regra de negócio em software que funciona
+
+## Ferramentas
+
+Python (pandas, Jupyter) · SQL e PostgreSQL · JavaScript · HTML e CSS · PHP · Git e GitHub
+
+## Projetos
+
+| Projeto | O que é |
+| --- | --- |
+| [LoopInfinito](https://github.com/rafazou/LoopInfinito) | Protótipo de um quiz diário de programação para alunos, com ranking e cadastro de perguntas pelo professor. Feito na Jornada de Programação Radical da UNIVAG, em 2023. |
+| [cardapio-online](https://github.com/rafazou/cardapio-online) | Cardápio de restaurante em PHP com PostgreSQL: lista de pratos por categoria e contador de carrinho. |
+| [estudos-python](https://github.com/rafazou/estudos-python) | Meu caderno de fundamentos de Python no Colab: tipos de dados, strings, operadores. |
+| [rafazou.github.io](https://rafazou.github.io) | Minha página pessoal. |
+
+## Contato
+
+Estou aberto a vagas e projetos de QA e desenvolvimento, inclusive remotos. Para falar comigo, use o contato do meu perfil aqui no GitHub.

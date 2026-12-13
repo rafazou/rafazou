@@ -27,6 +27,7 @@ Python (pandas, Jupyter) · SQL e PostgreSQL · JavaScript · HTML e CSS · PHP 
 
 | Projeto | O que é |
 | --- | --- |
+| [guia-do-bairro](https://github.com/rafazou/guia-do-bairro) | TCC de Engenharia de Software (UNIVAG, em dupla): plataforma para encontrar prestadores do bairro em Várzea Grande/MT em que cada avaliação está ligada a um atendimento concluído. Requisitos com critério de aceitação, modelagem e [protótipo navegável](https://guia-do-bairro-three.vercel.app). |
 | [LoopInfinito](https://github.com/rafazou/LoopInfinito) | Protótipo de um quiz diário de programação para alunos, com ranking e cadastro de perguntas pelo professor. Feito na Jornada de Programação Radical da UNIVAG, em 2023. |
 | [cardapio-online](https://github.com/rafazou/cardapio-online) | Cardápio de restaurante em PHP com PostgreSQL: lista de pratos por categoria e contador de carrinho. |
 | [estudos-python](https://github.com/rafazou/estudos-python) | Meu caderno de fundamentos de Python no Colab: tipos de dados, strings, operadores. |
